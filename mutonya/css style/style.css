@@ -1,0 +1,116 @@
+/* ========== Global Styles ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ========== Header ========== */
+header {
+  display: flex; /* Flexbox for alignment */
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #004080;
+  color: white;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* ========== Hero Section ========== */
+.hero {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: url('church-bg.jpg') no-repeat center center/cover;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* ========== Main Content Grid ========== */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3-column layout */
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.grid-item {
+  background: #f4f4f4;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ========== Footer ========== */
+footer {
+  display: flex; /* Flexbox */
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  background: #004080;
+  color: white;
+  margin-top: 2rem;
+}
+
+/* ========== Responsive Design ========== */
+
+/* Tablets */
+@media (max-width: 900px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .grid-container {
+    grid-template-columns: 1fr; /* Single column */
+  }
+
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+}
